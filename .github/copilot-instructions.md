@@ -1,4 +1,4 @@
-# AGENTS.md
+# Copilot instructions
 
 This project is a Codename One cross-platform mobile app (Java 17 / Maven /
 ParparVM-iOS / Android / JavaScript / desktop). A vendor-neutral authoring skill
