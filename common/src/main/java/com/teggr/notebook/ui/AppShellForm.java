@@ -299,7 +299,7 @@ public class AppShellForm extends Form {
         syncSearchFieldText(notesSearchField, "");
         updateSearchCancelButton();
         runSearch("", false);
-        Display.getInstance().hideNativeKeyboard();
+        Display.getInstance().setShowVirtualKeyboard(false);
     }
 
     private void syncSearchFieldText(TextField target, String value) {
